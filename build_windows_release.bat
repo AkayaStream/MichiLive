@@ -8,6 +8,10 @@ echo  MichiLive - Release candidate build
  echo ==========================================
 
 if not exist "main.py" goto :missing_main
+if exist "legal\INTERNAL_ONLY.txt" (
+  echo [ERREUR] Retirer legal\INTERNAL_ONLY.txt du dossier RC avant la compilation.
+  goto :failed
+)
 if not exist "requirements.txt" goto :missing_req
 for %%D in (assets themes lang legal) do (
   if not exist "%%D\" (
@@ -15,7 +19,7 @@ for %%D in (assets themes lang legal) do (
     goto :failed
   )
 )
-for %%F in (LICENSE.txt THIRD_PARTY_NOTICES.txt SOURCE_CODE.txt INTERNAL_ONLY.txt) do (
+for %%F in (LICENSE.txt THIRD_PARTY_NOTICES.txt SOURCE_CODE.txt ASSET_LICENSES.txt) do (
   if not exist "legal\%%F" goto :failed
 )
 if not exist "assets\michilive_app.ico" (
@@ -38,14 +42,14 @@ REM Conserver la disposition validee par le build DEBUG.
 REM Ne pas ajouter config.json, .env, tokens, logs ou autres donnees personnelles.
 for /f "delims=" %%V in ('"%PY%" version.py') do set "APP_VERSION=%%V"
 if not defined APP_VERSION goto :failed
-set "ARCHIVE=MichiLive_%APP_VERSION%_PATCH08B_INTERNAL_Portable.zip"
+set "ARCHIVE=MichiLive_%APP_VERSION%_Portable.zip"
 "%PY%" -m PyInstaller --noconfirm --clean MichiLive.spec
 if errorlevel 1 goto :failed
 if not exist "dist\MichiLive\MichiLive.exe" goto :failed
 ".venv-build\Scripts\python.exe" verify_distribution.py
 if errorlevel 1 goto :failed
 
-for %%F in (LICENSE.txt THIRD_PARTY_NOTICES.txt SOURCE_CODE.txt INTERNAL_ONLY.txt) do (
+for %%F in (LICENSE.txt THIRD_PARTY_NOTICES.txt SOURCE_CODE.txt ASSET_LICENSES.txt) do (
   if not exist "dist\MichiLive\legal\%%F" goto :failed
 )
 REM Un ZIP propre cree a partir du dossier compile uniquement.
@@ -63,6 +67,8 @@ if errorlevel 1 goto :failed
 echo.
 echo [OK] Application : dist\MichiLive\MichiLive.exe
 echo [OK] Archive : %ARCHIVE%
+powershell -NoProfile -Command "$ErrorActionPreference='Stop'; $h=Get-FileHash -Algorithm SHA256 -LiteralPath $env:ARCHIVE; ($h.Hash.ToLower()+'  '+$env:ARCHIVE) | Set-Content -Encoding ascii -LiteralPath ($env:ARCHIVE+'.sha256')"
+if errorlevel 1 goto :failed
 echo [IMPORTANT] Tester le .exe, puis verifier le ZIP avant partage.
 echo [IMPORTANT] Garder le build DEBUG pour les diagnostics.
 pause

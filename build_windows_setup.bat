@@ -34,7 +34,7 @@ if errorlevel 1 goto :hash_failed
 if not exist "%SETUP%.sha256" goto :hash_failed
 echo [OK] %SETUP%
 echo [OK] %SETUP%.sha256
-echo [IMPORTANT] Version interne de test - ne pas publier.
+echo [IMPORTANT] RC candidate - publication sur validation finale uniquement.
 pause
 exit /b 0
 :version_failed
