@@ -1,0 +1,116 @@
+﻿Composant,Module source,Licence,Texte original,État,Présence du composant tiers
+extra-cmake-modules,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/cmake/3rdparty/extra-cmake-modules/COPYING-CMAKE-SCRIPTS,Texte repris,Inclusion binaire à établir
+KWin,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/cmake/3rdparty/kwin/COPYING-CMAKE-SCRIPTS,Texte repris,Inclusion binaire à établir
+D3D12 Memory Allocator,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/D3D12MemoryAllocator/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Vulkan Memory Allocator,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Native Style for Android,qtbase-everywhere-src-6.12.0,Apache-2.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/android/LICENSE,Texte repris,Inclusion binaire à établir
+BLAKE2 (reference implementation),qtbase-everywhere-src-6.12.0,CC0-1.0 OR Apache-2.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/blake2/COPYING,Texte repris,Inclusion binaire à établir
+Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/double-conversion/LICENSE,Texte repris,Inclusion binaire à établir
+Easing Equations by Robert Penner,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/easing/LICENSE,Texte repris,Inclusion binaire à établir
+Emoji Segmenter,qtbase-everywhere-src-6.12.0,Apache-2.0,,Aucun chemin déclaré,Inclusion binaire à établir
+forkfd,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/forkfd/LICENSE,Texte repris,Inclusion binaire à établir
+Freetype 2,qtbase-everywhere-src-6.12.0,FTL OR GPL-2.0-only,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Freetype 2 - zlib,qtbase-everywhere-src-6.12.0,Zlib,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/ZLIB-LICENSE.txt,Texte repris,Inclusion binaire à établir
+Freetype 2 - Bitmap Distribution Format (BDF) support,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/BDF-LICENSE.txt,Texte repris,Inclusion binaire à établir
+Freetype 2 - Portable Compiled Format (PCF) support,qtbase-everywhere-src-6.12.0,MIT AND MIT-open-group,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/PCF-LICENSE.txt,Texte repris,Inclusion binaire à établir
+Gradle wrapper,qtbase-everywhere-src-6.12.0,Apache-2.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/gradle/LICENSE,Texte repris,Inclusion binaire à établir
+HarfBuzz-NG,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/harfbuzz-ng/COPYING,Texte repris,Inclusion binaire à établir
+sRGB color profile icc file,qtbase-everywhere-src-6.12.0,LicenseRef-ICC-License,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/icc/LICENSE.txt,Texte repris,Inclusion binaire à établir
+LibJPEG-turbo,qtbase-everywhere-src-6.12.0,IJG AND BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/LICENSE,Texte repris,Inclusion binaire à établir
+LibJPEG-turbo,qtbase-everywhere-src-6.12.0,IJG AND BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/ijg-license.txt,Texte repris,Inclusion binaire à établir
+LibPNG,qtbase-everywhere-src-6.12.0,Libpng AND libpng-2.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/libpng/LICENSE,Texte repris,Inclusion binaire à établir
+The Public Suffix List,qtbase-everywhere-src-6.12.0,MPL-2.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/libpsl/PSL-LICENSE.txt,Texte repris,Inclusion binaire à établir
+libpsl - C library to handle the Public Suffix List,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/libpsl/src/LICENSE.chromium,Texte repris,Inclusion binaire à établir
+MD4,qtbase-everywhere-src-6.12.0,CC0-1.0,,Aucun chemin déclaré,Inclusion binaire à établir
+MD4C,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/md4c/LICENSE.md,Texte repris,Inclusion binaire à établir
+MD5,qtbase-everywhere-src-6.12.0,CC0-1.0,,Aucun chemin déclaré,Inclusion binaire à établir
+PCRE2,qtbase-everywhere-src-6.12.0,LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/pcre2/LICENCE.md,Texte repris,Inclusion binaire à établir
+PCRE2 - Stack-less Just-In-Time Compiler,qtbase-everywhere-src-6.12.0,BSD-2-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/pcre2/LICENSE-SLJIT,Texte repris,Inclusion binaire à établir
+Pixman,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/pixman/LICENSE,Texte repris,Inclusion binaire à établir
+Secure Hash Algorithms SHA-384 and SHA-512,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/rfc6234/LICENSE,Texte repris,Inclusion binaire à établir
+Secure Hash Algorithm SHA-1,qtbase-everywhere-src-6.12.0,LicenseRef-SHA1-Public-Domain,,Aucun chemin déclaré,Inclusion binaire à établir
+Secure Hash Algorithm SHA-3 - brg_endian,qtbase-everywhere-src-6.12.0,BSD-2-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/sha3/BRG_ENDIAN_LICENSE,Texte repris,Inclusion binaire à établir
+Secure Hash Algorithm SHA-3 - Keccak,qtbase-everywhere-src-6.12.0,CC0-1.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/sha3/CC0_LICENSE,Texte repris,Inclusion binaire à établir
+SipHash Algorithm,qtbase-everywhere-src-6.12.0,CC0-1.0,,Aucun chemin déclaré,Inclusion binaire à établir
+SQLite,qtbase-everywhere-src-6.12.0,blessing,,Aucun chemin déclaré,Inclusion binaire à établir
+TinyCBOR,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/tinycbor/LICENSE,Texte repris,Inclusion binaire à établir
+DejaVu Fonts,qtbase-everywhere-src-6.12.0,Bitstream-Vera,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wasm/DEJAVU-LICENSE,Texte repris,Inclusion binaire à établir
+Wayland KDE DBus Menu Protocol,qtbase-everywhere-src-6.12.0,LGPL-2.1-or-later,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/appmenu/LGPL-2.1-or-later.txt,Texte repris,Inclusion binaire à établir
+Wayland Color Management Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Fractional Scale Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Fullscreen Shell Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Linux Dmabuf V1 Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Linux Dmabuf Unstable V1 Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Pointer Gestures Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Pointer Warp Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Presentation Time Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Scaler Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Session Management Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Tablet Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Text Input Protocol v1,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Text Input Protocol v2,qtbase-everywhere-src-6.12.0,HPND,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/text-input/v2/HPND_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Text Input Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Viewporter Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland EGLStream Controller Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wlr Data Control Unstable V1 Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Primary Selection Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland xdg-activation Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland xdg-decoration Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland Dialog Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland XDG Foreign Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland XDG Output Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland XDG Shell Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland XDG System Bell Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wayland xdg-toplevel-icon Protocol,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/wayland/protocols/MIT_LICENSE.txt,Texte repris,Inclusion binaire à établir
+Wintab API,qtbase-everywhere-src-6.12.0,LicenseRef-Lcs-Telegraphics,,Aucun chemin déclaré,Inclusion binaire à établir
+XCB-XInput,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/xcb/LICENSE,Texte repris,Inclusion binaire à établir
+Data Compression Library (zlib),qtbase-everywhere-src-6.12.0,Zlib,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/zlib/LICENSE,Texte repris,Inclusion binaire à établir
+tl::expected,qtbase-everywhere-src-6.12.0,CC0-1.0,,Aucun chemin déclaré,Inclusion binaire à établir
+QEventDispatcher on macOS,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/corelib/kernel/LICENSE.QEVENTDISPATCHER_CF.txt,Texte repris,Inclusion binaire à établir
+Apache Tika MimeType Definitions,qtbase-everywhere-src-6.12.0,Apache-2.0,,Aucun chemin déclaré,Inclusion binaire à établir
+Unicode Character Database (UCD),qtbase-everywhere-src-6.12.0,Unicode-3.0,,Aucun chemin déclaré,Inclusion binaire à établir
+Unicode Common Locale Data Repository (CLDR),qtbase-everywhere-src-6.12.0,Unicode-3.0,,Aucun chemin déclaré,Inclusion binaire à établir
+libdbus-1 headers,qtbase-everywhere-src-6.12.0,AFL-2.1 OR GPL-2.0-or-later,textes-originaux/qtbase-everywhere-src-6.12.0/src/dbus/LICENSE.LIBDBUS-1.txt,Texte repris,Inclusion binaire à établir
+OpenGL Headers,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/opengl/LICENSE.KHRONOS.txt,Texte repris,Inclusion binaire à établir
+OpenGL ES 2 Headers,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/opengl/LICENSE.KHRONOS.txt,Texte repris,Inclusion binaire à établir
+Anti-aliasing rasterizer from FreeType 2,qtbase-everywhere-src-6.12.0,FTL OR GPL-2.0-only,textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/freetype/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Smooth Scaling Algorithm,qtbase-everywhere-src-6.12.0,BSD-2-Clause AND Imlib2,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/painting/LICENSE.QIMAGETRANSFORM.txt,Texte repris,Inclusion binaire à établir
+X Server helper,qtbase-everywhere-src-6.12.0,X11 AND HPND,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/painting/LICENSE.XCONSORTIUM.txt,Texte repris,Inclusion binaire à établir
+Mipmap generator for D3D12,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/rhi/LICENSE.MiniEngine.txt,Texte repris,Inclusion binaire à établir
+Adobe Glyph List For New Fonts,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/text/LICENSE.AGLFN.txt,Texte repris,Inclusion binaire à établir
+XSVG,qtbase-everywhere-src-6.12.0,HPND-sell-variant,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/util/LICENSE.XSVG.txt,Texte repris,Inclusion binaire à établir
+Vulkan API Registry,qtbase-everywhere-src-6.12.0,Apache-2.0 OR MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/gui/vulkan/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Cocoa Platform Plugin,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/plugins/platforms/cocoa/LICENSE.COCOA.txt,Texte repris,Inclusion binaire à établir
+cmake-runcmake-test-modules,qtbase-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/testinternal/3rdparty/cmake/Copyright.txt,Texte repris,Inclusion binaire à établir
+Catch2,qtbase-everywhere-src-6.12.0,BSL-1.0,textes-originaux/qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/catch2/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Cycle,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/cycle/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Linux Performance Events,qtbase-everywhere-src-6.12.0,GPL-2.0-only WITH Linux-syscall-note,textes-originaux/qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/linux/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Valgrind,qtbase-everywhere-src-6.12.0,BSD-4-Clause,textes-originaux/qtbase-everywhere-src-6.12.0/src/testlib/3rdparty/valgrind/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Sbom Test Parent,qtbase-everywhere-src-6.12.0,MIT,,Aucun chemin déclaré,Inclusion binaire à établir
+Sbom Test Child,qtbase-everywhere-src-6.12.0,BSD-3-Clause,,Aucun chemin déclaré,Inclusion binaire à établir
+WebGradients,qtbase-everywhere-src-6.12.0,MIT,textes-originaux/qtbase-everywhere-src-6.12.0/util/gradientgen/LICENSE.WEBGRADIENTS.txt,Texte repris,Inclusion binaire à établir
+Georama,qtdeclarative-everywhere-src-6.12.0,OFL-1.1,,Aucun chemin déclaré,Inclusion binaire à établir
+Weather icons from the Noto Emoji collection,qtdeclarative-everywhere-src-6.12.0,Apache-2.0,,Aucun chemin déclaré,Inclusion binaire à établir
+Map of Europe from Wikipedia,qtdeclarative-everywhere-src-6.12.0,CC-BY-3.0,,Aucun chemin déclaré,Inclusion binaire à établir
+Work Sans font by Wei Huang,qtdeclarative-everywhere-src-6.12.0,OFL-1.1,,Aucun chemin déclaré,Inclusion binaire à établir
+Gear Icon,qtdeclarative-everywhere-src-6.12.0,MIT,,Aucun chemin déclaré,Inclusion binaire à établir
+JavaScriptCore Macro Assembler,qtdeclarative-everywhere-src-6.12.0,BSD-2-Clause,textes-originaux/qtdeclarative-everywhere-src-6.12.0/src/3rdparty/masm/LICENSE,Texte repris,Inclusion binaire à établir
+Yoga,qtdeclarative-everywhere-src-6.12.0,MIT,textes-originaux/qtdeclarative-everywhere-src-6.12.0/src/3rdparty/yoga/LICENSE,Texte repris,Inclusion binaire à établir
+Shadow values from Angular Material,qtdeclarative-everywhere-src-6.12.0,MIT,textes-originaux/qtdeclarative-everywhere-src-6.12.0/src/quickcontrols/material/LICENSE.ANGULARJS.txt,Texte repris,Inclusion binaire à établir
+TIFF Software Distribution (libtiff),qtimageformats-everywhere-src-6.12.0,libtiff,textes-originaux/qtimageformats-everywhere-src-6.12.0/src/3rdparty/libtiff/COPYRIGHT,Texte repris,Inclusion binaire à établir
+WebP (libwebp),qtimageformats-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtimageformats-everywhere-src-6.12.0/src/3rdparty/libwebp/COPYING,Texte repris,Inclusion binaire à établir
+DR Libs (audiosource example),qtmultimedia-everywhere-src-6.12.0,Unlicense OR MIT-0,textes-originaux/qtmultimedia-everywhere-src-6.12.0/examples/multimedia/audiosource/3rdparty/dr_libs/LICENSE,Texte repris,Inclusion binaire à établir
+DR Libs,qtmultimedia-everywhere-src-6.12.0,Unlicense OR MIT-0,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/dr_libs/LICENSE,Texte repris,Inclusion binaire à établir
+Eigen,qtmultimedia-everywhere-src-6.12.0,MPL-2.0 AND BSD-3-Clause,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/eigen/COPYING.APACHE,Texte repris,Inclusion binaire à établir
+Eigen,qtmultimedia-everywhere-src-6.12.0,MPL-2.0 AND BSD-3-Clause,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/eigen/COPYING.MINPACK,Texte repris,Inclusion binaire à établir
+Eigen,qtmultimedia-everywhere-src-6.12.0,MPL-2.0 AND BSD-3-Clause,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/eigen/COPYING.MPL2,Texte repris,Inclusion binaire à établir
+Eigen,qtmultimedia-everywhere-src-6.12.0,MPL-2.0 AND BSD-3-Clause,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/eigen/COPYING.BSD,Texte repris,Inclusion binaire à établir
+FFmpeg,qtmultimedia-everywhere-src-6.12.0,LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-Source-Code AND ISC AND MIT AND MPL-2.0,,Aucun chemin déclaré,Inclusion binaire à établir
+libjpeg,qtmultimedia-everywhere-src-6.12.0,IJG,,Aucun chemin déclaré,Inclusion binaire à établir
+zlib,qtmultimedia-everywhere-src-6.12.0,Zlib,,Aucun chemin déclaré,Inclusion binaire à établir
+boost,qtmultimedia-everywhere-src-6.12.0,BSL-1.0,,Aucun chemin déclaré,Inclusion binaire à établir
+pffft,qtmultimedia-everywhere-src-6.12.0,BSD-3-Clause,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/pffft/LICENSE,Texte repris,Inclusion binaire à établir
+Resonance Audio,qtmultimedia-everywhere-src-6.12.0,Apache-2.0,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/resonance-audio/LICENSE,Texte repris,Inclusion binaire à établir
+Signalsmith Stretch,qtmultimedia-everywhere-src-6.12.0,MIT,textes-originaux/qtmultimedia-everywhere-src-6.12.0/src/3rdparty/signalsmith-stretch/LICENSE.txt,Texte repris,Inclusion binaire à établir
+Two-Level Segregated Fit,qtmultimedia-everywhere-src-6.12.0,BSD-3-Clause,,Aucun chemin déclaré,Inclusion binaire à établir

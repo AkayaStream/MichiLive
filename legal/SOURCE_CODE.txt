@@ -1,0 +1,13 @@
+MichiLive — Sources correspondantes / Corresponding source
+Brouillon interne / Internal draft
+
+Canal prévu / Planned channel: GitHub Releases, accessible depuis les canaux officiels Akaya Studios / accessible via official Akaya Studios channels.
+Lien direct de la version / Direct release link: à renseigner après vérification / pending verification.
+Version et empreintes de l’installeur et du portable / Installer and portable version and hashes: à renseigner pour la RC publiée / pending for the release candidate.
+
+FR — Associer au binaire le commit ou l’archive source de MichiLive, les scripts et instructions de compilation et d’installation, et les sources correspondantes des composants tiers selon leurs licences. Pour Qt, PySide6, Shiboken et FFmpeg, documenter les archives exactes, les options de construction et les correctifs applicables. Vérifier le téléchargement des sources et publier le lien à côté des binaires.
+
+EN — Match each binary to the MichiLive source commit or archive, build and installation scripts and instructions, and third-party corresponding source as required by the applicable licenses. For Qt, PySide6, Shiboken and FFmpeg, record the exact archives, build options and applicable patches. Verify the source downloads and publish the link alongside the binaries.
+
+Ce brouillon ne constitue pas une offre de sources.
+This draft is not a source offer.

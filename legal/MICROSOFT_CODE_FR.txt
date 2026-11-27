@@ -1,0 +1,11 @@
+﻿Conditions relatives au code Microsoft incorporé — version de test interne
+
+MichiLive est distribué sous GPL-3.0-only. Cette page concerne uniquement le code redistribuable Microsoft incorporé lors de la liaison des binaires officiels CPython Windows. Les droits accordés sur MichiLive par la GPLv3 restent applicables.
+
+En acceptant, vous vous engagez, pour ce code Microsoft, à respecter les conditions applicables, notamment à conserver ses mentions de copyright, de marque et de brevet, à ne pas suggérer un parrainage par Microsoft, à respecter le périmètre des plateformes Microsoft prévu par la licence et à ne pas intégrer ce code dans un programme malveillant, trompeur ou illicite.
+
+Conditions CPython Windows et références Microsoft
+https://github.com/python/cpython/blob/v3.13.17/PC/crtlicense.txt
+https://visualstudio.microsoft.com/license-terms/vs2022-ga-community/
+
+Le texte CPython complet est fourni dans legal/licenses/CPython-3.13.17/LICENSE.txt.

@@ -1,0 +1,406 @@
+/* MichiLive — thème Cyan (cyan.qss) */
+
+/* ===== 01 — Fenêtre principale et styles globaux ===== */
+
+QMainWindow, QWidget {
+    background-color: #10191F;
+    color: #EDF8FA;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+/* ===== 02 — Barre latérale et navigation ===== */
+
+QFrame#sidebar {
+    background-color: #1B2932;
+    border-right: 1px solid #252E30;
+}
+
+QLabel#logo {
+    color: #A8E0EB;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+QLabel#version {
+    color: #9D9096;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+QPushButton#navButton {
+    background-color: transparent;
+    color: #C9D3D5;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+QPushButton#navButton:hover {
+    background-color: #252E30;
+    color: #FFFFFF;
+}
+
+QPushButton#navButton:checked {
+    background-color: #008FA3;
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+/* ===== 03 — Titres et contenu ===== */
+
+QLabel#pageTitle {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+QLabel#pageSubtitle {
+    color: #A7B7BA;
+    font-size: 14px;
+}
+
+QLabel#welcome {
+    background-color: #1B2224;
+    border: 1px solid #35505B;
+    border-radius: 12px;
+    padding: 25px;
+    color: #DAEBEF;
+    font-size: 16px;
+}
+
+QLabel#status {
+    color: #9EDAE5;
+    font-size: 12px;
+}
+
+/* ===== 04 — Bouton quitter ===== */
+
+QPushButton#quitButton {
+    background-color: transparent;
+    color: #9EDAE5;
+    border: 1px solid #426065;
+    border-radius: 9px;
+    padding: 12px;
+    text-align: left;
+}
+
+QPushButton#quitButton:hover {
+    background-color: #37656D;
+    color: #FFFFFF;
+}
+
+
+/* ===== 05 — Onglets ===== */
+
+QTabWidget::pane {
+    border: 1px solid #35505B;
+    border-radius: 9px;
+    background-color: #1B2932;
+}
+
+QTabBar::tab {
+    background-color: #1B2932;
+    color: #C9D3D5;
+    padding: 12px 20px;
+    margin-right: 4px;
+}
+
+QTabBar::tab:selected {
+    background-color: #008FA3;
+    color: white;
+}
+
+/* ===== 06 — Champs et formulaires ===== */
+
+QLineEdit, QComboBox, QSpinBox {
+    background-color: #10191F;
+    color: #FFFFFF;
+    border: 1px solid #415357;
+    border-radius: 7px;
+    padding: 8px;
+    min-height: 20px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border: 1px solid #62C7DA;
+}
+
+QCheckBox {
+    color: #DAEBEF;
+    spacing: 9px;
+}
+
+/* ===== 07 — Boutons de sauvegarde ===== */
+
+QPushButton#saveButton {
+    background-color: #008FA3;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 13px;
+    font-weight: bold;
+}
+
+QPushButton#saveButton:hover {
+    background-color: #17B5CA;
+}
+
+
+/* Cartes de connexion du tableau de bord */
+
+/* ===== 08 — Tableau de bord : connexions ===== */
+
+QFrame#connectionCard {
+    background-color: #1B2932;
+    border: 1px solid #3B4E52;
+    border-radius: 10px;
+}
+
+QLabel#connectionName {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}
+
+QLabel#connectionStatus {
+    color: #B1C3C7;
+    font-size: 12px;
+    border: none;
+    background: transparent;
+}
+
+QLabel#connectionDescription {
+    color: #B1C3C7;
+    font-size: 12px;
+    border: none;
+    background: transparent;
+}
+
+QPushButton#connectionButton {
+    background-color: #008FA3;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 9px;
+    font-weight: bold;
+}
+
+QPushButton#connectionButton:hover {
+    background-color: #419DAE;
+}
+
+QPushButton#connectionButton:disabled {
+    background-color: #2F3D3F;
+    color: #83999D;
+}
+
+QLabel#sectionTitle {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* Fenêtre d'autorisation Twitch */
+
+/* ===== 09 — Autorisation Twitch ===== */
+
+QFrame#authCodeFrame {
+    background-color: #1B2932;
+    border: 1px solid #008FA3;
+    border-radius: 10px;
+}
+
+QLabel#authCodeTitle {
+    color: #B1C3C7;
+    font-size: 11px;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}
+
+QLabel#authCode {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+}
+
+QLabel#authStatus {
+    color: #B1C3C7;
+    font-size: 12px;
+}
+
+
+QFrame#twitchProfileCard {
+    background-color: #212829;
+    border: 1px solid #354548;
+    border-radius: 10px;
+}
+
+QLabel#twitchAvatar {
+    background-color: #3F5357;
+    border: none;
+    border-radius: 27px;
+    color: #B9DFE6;
+    font-size: 23px;
+}
+
+
+QLabel#twitchProfileName {
+    color: #EDF8FA;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QLabel#twitchProfileStatus {
+    color: #ADCED4;
+    font-size: 11px;
+}
+
+
+QFrame#twitchProfileCard QLabel#twitchProfileName {
+    background-color: transparent;
+    border: none;
+    color: #EDF8FA;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QFrame#twitchProfileCard QLabel#twitchProfileStatus {
+    background-color: transparent;
+    border: none;
+    color: #ADCED4;
+    font-size: 11px;
+}
+
+
+QFrame#authTipFrame {
+    background-color: #212829;
+    border: 1px solid #5B777C;
+    border-radius: 8px;
+}
+
+QLabel#authTipTitle {
+    background-color: transparent;
+    border: none;
+    color: #B9E5ED;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+QLabel#authTipText {
+    background-color: transparent;
+    border: none;
+    color: #BCD2D6;
+    font-size: 12px;
+}
+
+/* Boutons de copie - Connexion Twitch */
+
+/* ===== 10 — Autorisation Twitch : copie ===== */
+
+QPushButton#authCopyButton {
+    background-color: #2C4F56;
+    color: #F5FAFB;
+    border: 1px solid #6AACB9;
+    border-radius: 7px;
+    padding: 9px 14px;
+    font-weight: bold;
+}
+
+QPushButton#authCopyButton:hover {
+    background-color: #568088;
+    border-color: #9ECDD6;
+}
+
+QPushButton#authCopyButton:pressed {
+    background-color: #31494D;
+}
+
+QPushButton#authCopyButton:disabled {
+    background-color: #2C383A;
+    color: #81989C;
+    border-color: #3E4C4F;
+}
+
+
+/* MichiLive — Boutons de la page Commandes */
+
+/* ===== 11 — Commandes et actions ===== */
+
+QPushButton#commandSceneButton,
+QPushButton#commandActionButton {
+    background-color: #242E2F;
+    color: #EDF8FA;
+    border: 1px solid #415357;
+    border-radius: 9px;
+    padding: 10px 15px;
+    font-weight: 500;
+}
+
+QPushButton#commandSceneButton:hover,
+QPushButton#commandActionButton:hover {
+    background-color: #2C4F56;
+    border-color: #62C7DA;
+}
+
+QPushButton#commandSceneButton:pressed,
+QPushButton#commandActionButton:pressed {
+    background-color: #008FA3;
+}
+
+QPushButton#commandPrimaryButton {
+    background-color: #008FA3;
+    color: #FFFFFF;
+    border: 1px solid #419DAE;
+    border-radius: 9px;
+    padding: 10px 16px;
+    font-weight: bold;
+}
+
+QPushButton#commandPrimaryButton:hover {
+    background-color: #17B5CA;
+    border-color: #9ECDD6;
+}
+
+QPushButton#commandPrimaryButton:pressed {
+    background-color: #2C4F56;
+}
+
+/* Les actions sont encore désactivées pour le prototype */
+
+QPushButton#commandSceneButton:disabled,
+QPushButton#commandActionButton:disabled {
+    background-color: #242E2F;
+    color: #C9D3D5;
+    border-color: #354548;
+}
+
+QPushButton#commandPrimaryButton:disabled {
+    background-color: #2C4F56;
+    color: #CEE3E7;
+    border-color: #008FA3;
+}
+
+/* Fenêtres secondaires MichiLive */
+
+/* ===== 12 — Fenêtres secondaires ===== */
+
+QDialog {
+    background-color: #10191F;
+    color: #EDF8FA;
+    font-family: "Segoe UI";
+    font-size: 14px;
+}
+
+QDialogButtonBox QPushButton {
+    min-width: 95px;
+    min-height: 22px;
+}

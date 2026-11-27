@@ -1,0 +1,112 @@
+﻿ID,Composant,Module source,Binaire ou dossier observé,Constat
+extra-cmake-modules,extra-cmake-modules,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Usage déclaré: tools; inclusion dans le paquet à établir
+kwin,KWin,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Usage déclaré: tools; inclusion dans le paquet à établir
+d3d12memoryallocator,D3D12 Memory Allocator,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+vulkanmemoryallocator,Vulkan Memory Allocator,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+android-native-style,Native Style for Android,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+blake2,BLAKE2 (reference implementation),qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+doubleconversion,Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+easing,Easing Equations by Robert Penner,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+emoji-segmenter,Emoji Segmenter,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+forkfd,forkfd,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+freetype,Freetype 2,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+freetype-zlib,Freetype 2 - zlib,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+freetype-bdf,Freetype 2 - Bitmap Distribution Format (BDF) support,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+freetype-pcf,Freetype 2 - Portable Compiled Format (PCF) support,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+android-gradle-wrapper,Gradle wrapper,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Usage déclaré: tools; inclusion dans le paquet à établir
+harfbuzz-ng,HarfBuzz-NG,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+icc-srgb-color-profile,sRGB color profile icc file,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+libjpeg,LibJPEG-turbo,qtbase-everywhere-src-6.12.0,MichiLive/PySide6/plugins/imageformats/qjpeg.dll,LibJPEG-turbo 3.2.0 identifié par chaîne de version et copyright dans qjpeg.dll
+libpng,LibPNG,qtbase-everywhere-src-6.12.0,MichiLive/PySide6/Qt6Gui.dll,Diagnostic interne libpng trouvé dans le binaire; retenir la notice du composant; version exacte du code compilé non vérifiée
+psl-data,The Public Suffix List,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+libpsl,libpsl - C library to handle the Public Suffix List,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+md4,MD4,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+md4c,MD4C,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+md5,MD5,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+pcre2,PCRE2,qtbase-everywhere-src-6.12.0,MichiLive/PySide6/Qt6Core.dll,Message interne PCRE2 trouvé dans le binaire; retenir la notice du composant; version exacte du code compilé non vérifiée
+pcre2-sljit,PCRE2 - Stack-less Just-In-Time Compiler,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+pixman,Pixman,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+rfc6234,Secure Hash Algorithms SHA-384 and SHA-512,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+sha1,Secure Hash Algorithm SHA-1,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+sha3_endian,Secure Hash Algorithm SHA-3 - brg_endian,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+sha3_keccak,Secure Hash Algorithm SHA-3 - Keccak,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+siphash,SipHash Algorithm,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+sqlite,SQLite,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun plugin SQL ni qsqlite.dll dans le portable
+tinycbor,TinyCBOR,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+dejayvu,DejaVu Fonts,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+appmenu,Wayland KDE DBus Menu Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+wayland-color-management-protocol,Wayland Color Management Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+fractional-scale-v1,Wayland Fractional Scale Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+wayland-fullscreen-protocol,Wayland Fullscreen Shell Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-linux-dmabuf-v1,Wayland Linux Dmabuf V1 Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-linux-dmabuf-unstable-v1,Wayland Linux Dmabuf Unstable V1 Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-pointer-gestures-protocol,Wayland Pointer Gestures Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-pointer-warp-protocol,Wayland Pointer Warp Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+presentation-time.xml,Presentation Time Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+wayland-scaler-protocol,Wayland Scaler Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-session-management-protocol,Wayland Session Management Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-tablet-protocol,Wayland Tablet Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-text-input-unstable-v1,Wayland Text Input Protocol v1,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-text-input-unstable-v2,Wayland Text Input Protocol v2,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-text-input-unstable-v3,Wayland Text Input Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-viewporter-protocol,Wayland Viewporter Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-protocol,Wayland Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-eglstream-controller,Wayland EGLStream Controller Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wlr-data-control-unstable-v1-protocol,Wlr Data Control Unstable V1 Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+wayland-primary-selection-protocol,Wayland Primary Selection Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-xdg-activation,Wayland xdg-activation Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-xdg-decoration-protocol,Wayland xdg-decoration Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+xdg-dialog-v1,Wayland Dialog Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+xdg-foreign-unstable-v2,Wayland XDG Foreign Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+wayland-xdg-output-protocol,Wayland XDG Output Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-xdg-shell-protocol,Wayland XDG Shell Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-xdg-system-bell-protocol,Wayland XDG System Bell Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wayland-xdg-toplevel-icon-protocol,Wayland xdg-toplevel-icon Protocol,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Aucun binaire Qt qwayland relevé; portée de cette entrée à confirmer
+wintab,Wintab API,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+xcb-xinput,XCB-XInput,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+zlib,Data Compression Library (zlib),qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+tlexpected,tl::expected,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+qeventdispatcher_cf,QEventDispatcher on macOS,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+tika-mimetypes,Apache Tika MimeType Definitions,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+unicode-character-database,Unicode Character Database (UCD),qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+unicode-cldr,Unicode Common Locale Data Repository (CLDR),qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+libdbus-1-headers,libdbus-1 headers,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+opengl-headers,OpenGL Headers,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+opengl-es2-headers,OpenGL ES 2 Headers,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+grayraster,Anti-aliasing rasterizer from FreeType 2,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+smooth-scaling-algorithm,Smooth Scaling Algorithm,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+xserverhelper,X Server helper,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+rhi-miniengine-d3d12-mipmap,Mipmap generator for D3D12,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+aglfn,Adobe Glyph List For New Fonts,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+xsvg,XSVG,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+vulkan-xml-spec,Vulkan API Registry,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+cocoa-platform-plugin,Cocoa Platform Plugin,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+cmake-runcmake-test-modules,cmake-runcmake-test-modules,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+catch2,Catch2,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+cycle,Cycle,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+linuxperf,Linux Performance Events,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+valgrind,Valgrind,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+sbom-test-parent,Sbom Test Parent,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Usage déclaré: tests; inclusion dans le paquet à établir
+sbom-test-child,Sbom Test Child,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Usage déclaré: tests; inclusion dans le paquet à établir
+webgradients,WebGradients,qtbase-everywhere-src-6.12.0,michilive/pyside6/qt6core.dll,Module présent; inclusion du composant tiers à établir
+georama-font,Georama,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Usage déclaré: examples; inclusion dans le paquet à établir
+weather-icons,Weather icons from the Noto Emoji collection,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Usage déclaré: examples; inclusion dans le paquet à établir
+map-of-europe,Map of Europe from Wikipedia,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Usage déclaré: examples; inclusion dans le paquet à établir
+work-sans-font,Work Sans font by Wei Huang,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Usage déclaré: examples; inclusion dans le paquet à établir
+gear-icon,Gear Icon,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Usage déclaré: examples; inclusion dans le paquet à établir
+masm,JavaScriptCore Macro Assembler,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Module présent; inclusion du composant tiers à établir
+yoga,Yoga,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Module présent; inclusion du composant tiers à établir
+shadow_angular_material,Shadow values from Angular Material,qtdeclarative-everywhere-src-6.12.0,michilive/pyside6/qt6qml.dll,Module présent; inclusion du composant tiers à établir
+libtiff,TIFF Software Distribution (libtiff),qtimageformats-everywhere-src-6.12.0,MichiLive/PySide6/plugins/imageformats/qtiff.dll,Chemin source libtiff tif_dir.c trouvé dans le binaire; retenir la notice du composant; version exacte du code compilé non vérifiée
+libwebp,WebP (libwebp),qtimageformats-everywhere-src-6.12.0,michilive/pyside6/plugins/imageformats/qgif.dll | michilive/pyside6/plugins/imageformats/qicns.dll | michilive/pyside6/plugins/imageformats/qico.dll | michilive/pyside6/plugins/imageformats/qjpeg.dll | michilive/pyside6/plugins/imageformats/qsvg.dll | michilive/pyside6/plugins/imageformats/qtga.dll | michilive/pyside6/plugins/imageformats/qtiff.dll | michilive/pyside6/plugins/imageformats/qwbmp.dll | michilive/pyside6/plugins/imageformats/qwebp.dll,Module présent; inclusion du composant tiers à établir
+audiosourceexample-dr_libs,DR Libs (audiosource example),qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Usage déclaré: examples; inclusion dans le paquet à établir
+dr_libs,DR Libs,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+eigen,Eigen,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+ffmpeg,FFmpeg,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/plugins/multimedia/ffmpegmediaplugin.dll | michilive/pyside6/avcodec-63.dll,Backend Qt et bibliothèque FFmpeg directement présents; voir LIC-003
+ffmpeg-libjpeg,libjpeg,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+ffmpeg-zlib,zlib,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+ffmpeg-boost,boost,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+pffft,pffft,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+resonance-audio,Resonance Audio,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+signalsmith-stretch,Signalsmith Stretch,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir
+tlsf,Two-Level Segregated Fit,qtmultimedia-everywhere-src-6.12.0,michilive/pyside6/qt6multimedia.dll,Module présent; inclusion du composant tiers à établir

@@ -1,0 +1,26 @@
+/* MichiLive - Typographie partagee entre les cinq themes.
+   Installer Oxanium et Inter sur Windows pour le rendu prevu.
+   Qt utilise une police de substitution si elles sont absentes. */
+
+QMainWindow, QWidget, QDialog {
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+QLabel#pageTitle, QLabel#sectionTitle, QLabel#servicesTitle,
+QPushButton#navButton, QPushButton#quitButton,
+QPushButton#connectionButton, QLabel#connectionName,
+QPushButton#commandActionButton, QPushButton#commandPrimaryButton {
+    font-family: "Oxanium", "Segoe UI", sans-serif;
+    font-weight: 600;
+}
+
+QLabel#pageTitle { font-size: 28px; }
+QLabel#sectionTitle { font-size: 19px; }
+QPushButton#navButton { font-size: 16px; }
+QPushButton#quitButton { font-size: 15px; }
+QLabel#servicesTitle {
+    background: transparent;
+    border: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}

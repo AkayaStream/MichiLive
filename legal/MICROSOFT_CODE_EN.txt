@@ -1,0 +1,11 @@
+﻿Terms for embedded Microsoft code — internal test version
+
+MichiLive is licensed under GPL-3.0-only. This page applies solely to Microsoft Distributable Code embedded at link time in the official CPython Windows binaries. The rights granted for MichiLive under GPLv3 continue to apply.
+
+By accepting, you agree to comply with the terms applicable to this Microsoft code, including preserving its copyright, trademark and patent notices, avoiding any implication of Microsoft endorsement, observing the licensed Microsoft platform scope, and keeping this code out of malicious, deceptive or unlawful programs.
+
+CPython Windows conditions and Microsoft references
+https://github.com/python/cpython/blob/v3.13.17/PC/crtlicense.txt
+https://visualstudio.microsoft.com/license-terms/vs2022-ga-community/
+
+The full CPython text is included in legal/licenses/CPython-3.13.17/LICENSE.txt.

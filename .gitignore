@@ -1,0 +1,18 @@
+# Python and Windows build output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+build/
+dist/
+dist_BACKUP*/
+*.exe
+*.zip
+*.sha256
+
+# Local configuration and credentials
+.env
+.env.*
+config.json
+tokens.json
+*.log

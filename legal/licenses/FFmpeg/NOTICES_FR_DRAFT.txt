@@ -1,0 +1,8 @@
+MichiLive — Projet de notices FFmpeg et zlib (INTERNE)
+FFmpeg 9.0.1 : Copyright (c) 2000-2023 the FFmpeg developers (attribution Qt). LGPL 2.1 ou ultérieure selon le rapport des DLL. https://ffmpeg.org/
+Attributions Qt : BSD-3-Clause, BSD-2-Clause, BSD-Source-Code, ISC, MIT, MPL-2.0 ; IJG, Zlib, BSL-1.0. Voir les textes originaux joints.
+
+this software is based in part on the work of the Independent JPEG Group
+
+zlib 1.3.1 : Jean-loup Gailly and Mark Adler. Voir LICENSE et README originaux. Adaptations Qt : voir documentation/MODIFICATIONS.md.
+Sources : https://ffmpeg.org/releases/ ; https://github.com/madler/zlib ; https://code.qt.io/cgit/qt/qt5.git/tree/coin/provisioning?h=v6.12.0

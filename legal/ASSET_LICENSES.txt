@@ -1,0 +1,12 @@
+MichiLive — Licences des ressources / Asset licenses
+Brouillon interne / Internal draft
+
+Notification sonore / Notification sound: Michi_Guzheng.wav
+Provenance / Origin: synthèse mathématique générée avec ChatGPT pour MichiLive, selon la confirmation du fondateur / mathematically synthesized with ChatGPT for MichiLive, as confirmed by the project founder.
+Chemin de destination / Target path: assets/sounds/notification.wav
+Licence prévue dans la limite des droits détenus / Intended license to the extent rights are held: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+SHA-256 du WAV de référence / Reference WAV SHA-256: dcb4da9a43a565e067bca61320d0551354337f73ef12700c68f1942b5900ac61
+
+Comparer le WAV du paquet final à cette référence.
+Compare the WAV in the final package with this reference.

@@ -1,0 +1,5 @@
+PySide6
+requests
+keyring
+obsws-python
+websocket-client
