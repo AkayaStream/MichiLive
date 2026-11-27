@@ -1,4 +1,4 @@
-﻿Conditions relatives au code Microsoft incorporé — version de test interne
+﻿Conditions relatives au code Microsoft incorporé
 
 MichiLive est distribué sous GPL-3.0-only. Cette page concerne uniquement le code redistribuable Microsoft incorporé lors de la liaison des binaires officiels CPython Windows. Les droits accordés sur MichiLive par la GPLv3 restent applicables.
 

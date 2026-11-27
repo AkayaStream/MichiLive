@@ -1,4 +1,4 @@
-MichiLive — INTERNAL DRAFT / BROUILLON INTERNE
+MichiLive — Notices des composants tiers / Third-party notices
 Copyright (C) 2026 Akaya
 
 MichiLive original code: GPL-3.0-only (see LICENSE.txt).
@@ -11,10 +11,10 @@ CPython 3.13.17 (Windows AMD64): see / voir licenses/CPython-3.13.17/LICENSE.txt
 Notification sonore / Notification sound: Michi_Guzheng.wav, sous CC BY 4.0 dans la limite des droits détenus. Voir / See ASSET_LICENSES.txt.
 
 OpenSSL 3.5.9, Expat and XZ/liblzma: see / voir licenses/native/.
-FFmpeg 9.0.1 and zlib 1.3.1: see / voir licenses/FFmpeg/ (including NOTICES_FR_DRAFT.txt and NOTICES_EN_DRAFT.txt), licenses/zlib/ and licenses/Qt-attributions/.
-Qt/PySide6/Shiboken 6.12.0: see / voir licenses/Qt-PySide6-Shiboken/ for the staged license texts, attribution register and NOTICES_QT_FR_EN.md.
+FFmpeg 9.0.1 and zlib 1.3.1: see / voir licenses/FFmpeg/ (including NOTICES_FR.txt and NOTICES_EN.txt), licenses/zlib/ and licenses/Qt-attributions/.
+Qt/PySide6/Shiboken 6.12.0: see / voir licenses/Qt-PySide6-Shiboken/ for the license texts, attribution register and NOTICES_QT_FR_EN.md.
 
 LibJPEG-turbo 3.2.0 (Qt qjpeg plugin): see / voir licenses/Qt-PySide6-Shiboken/textes-originaux/qtbase-everywhere-src-6.12.0/src/3rdparty/libjpeg/LICENSE and / et ijg-license.txt in the same directory.
 
-Pending for public release: complete the module-specific Qt/PySide6/Shiboken notices, confirm scope of XZ and FFmpeg third-party notices, document exact upstream builds and source delivery, resolve the conditions applicable to embedded Microsoft code, and verify final package contents.
-Not approved for public distribution.
+Sources correspondantes / Corresponding source: see / voir SOURCE_CODE.txt.
+Code Microsoft incorporé / Embedded Microsoft code: see / voir MICROSOFT_CODE_FR.txt and / et MICROSOFT_CODE_EN.txt.

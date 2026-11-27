@@ -1,4 +1,4 @@
-﻿Terms for embedded Microsoft code — internal test version
+﻿Terms for embedded Microsoft code
 
 MichiLive is licensed under GPL-3.0-only. This page applies solely to Microsoft Distributable Code embedded at link time in the official CPython Windows binaries. The rights granted for MichiLive under GPLv3 continue to apply.
 

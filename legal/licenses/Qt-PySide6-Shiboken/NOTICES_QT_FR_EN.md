@@ -1,6 +1,5 @@
-# Attributions Qt — PATCH08B
-Brouillon de publication / Release draft
-Périmètre / Scope: dépendances tierces reliées aux 35 cibles Qt via les SBOM SDK. FFmpeg est suivi séparément dans LIC-003. Les renvois SPDX atteignables depuis les DLL livrées ont été résolus. Voir le relevé SDK de LIC-002.
+# Attributions Qt / Qt attributions
+Périmètre / Scope: dépendances tierces reliées aux 35 cibles Qt via les SBOM SDK. Pour FFmpeg, voir [les notices dédiées](../FFmpeg/NOTICES_FR.txt). / For FFmpeg, see [the separate notices](../FFmpeg/NOTICES_EN.txt).
 
 ## Freetype 2 - Bitmap Distribution Format (BDF) support — qtbase
 Binaires / Binaries: Qt6Gui.dll, Qt6OpenGL.dll, Qt6Widgets.dll, qdirect2d.dll, qgif.dll, qico.dll, qjpeg.dll, qminimal.dll, qmodernwindowsstyle.dll, qoffscreen.dll, qtuiotouchplugin.dll, qwindows.dll
